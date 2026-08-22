@@ -17,6 +17,7 @@
   },
   "packages": {
     "Aspire.Hosting.JavaScript": "13.5.0",
-    "Aspire.Hosting.SqlServer": "13.5.0"
+    "Aspire.Hosting.SqlServer": "13.5.1",
+    "Aspire.Hosting.Azure.Storage": "13.5.1"
   }
 }
