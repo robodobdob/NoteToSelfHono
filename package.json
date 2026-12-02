@@ -7,17 +7,17 @@
     "build": "bun build src/index.tsx --outdir dist --target bun && cp -r static dist/"
   },
   "dependencies": {
-    "@azure/identity": "^4.13.1",
-    "@azure/storage-blob": "^12.33.0",
+    "@azure/identity": "^4.14.1",
+    "@azure/storage-blob": "^12.34.0",
     "hono": "4.11.7",
-    "mssql": "^12.7.0",
-    "react": "^19.2.8",
+    "mssql": "^12.8.3",
+    "react": "^19.3.1",
     "sharp": "^0.34.5",
     "uuid": "^13.0.2"
   },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/mssql": "^9.1.11",
-    "@types/react": "^19.2.18"
+    "@types/react": "^19.3.3"
   }
 }
