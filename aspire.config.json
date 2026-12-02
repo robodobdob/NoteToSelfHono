@@ -4,7 +4,7 @@
     "language": "typescript/nodejs"
   },
   "sdk": {
-    "version": "13.5.0"
+    "version": "17.0.0"
   },
   "profiles": {
     "https": {
@@ -16,8 +16,8 @@
     }
   },
   "packages": {
-    "Aspire.Hosting.JavaScript": "13.5.0",
-    "Aspire.Hosting.SqlServer": "13.5.1",
-    "Aspire.Hosting.Azure.Storage": "13.5.1"
+    "Aspire.Hosting.JavaScript": "17.0.0",
+    "Aspire.Hosting.SqlServer": "17.0.0",
+    "Aspire.Hosting.Azure.Storage": "17.0.0"
   }
 }
